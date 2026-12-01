@@ -5,11 +5,11 @@
 	"license": "GPL-2.0-or-later",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-connection": "^9.19.1-alpha",
+		"automattic/jetpack-connection": "^9.19.1",
 		"automattic/jetpack-plugins-installer": "^0.6.2",
-		"automattic/jetpack-sync": "^5.7.2-alpha",
-		"automattic/jetpack-protect-models": "^0.7.6-alpha",
-		"automattic/jetpack-plans": "^0.16.2-alpha"
+		"automattic/jetpack-sync": "^5.7.2",
+		"automattic/jetpack-protect-models": "^0.7.6",
+		"automattic/jetpack-plans": "^0.16.2"
 	},
 	"require-dev": {
 		"yoast/phpunit-polyfills": "^4.0.0",
