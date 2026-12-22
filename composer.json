@@ -1,36 +1,30 @@
 {
 	"name": "automattic/jetpack-protect-status",
 	"description": "This package contains the Protect Status API functionality to retrieve a site's scan status (WordPress, Themes, and Plugins threats).",
-	"type": "jetpack-library",
 	"license": "GPL-2.0-or-later",
+	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-connection": "^9.24.0",
-		"automattic/jetpack-plugins-installer": "^0.6.2",
-		"automattic/jetpack-sync": "^5.9.3",
-		"automattic/jetpack-protect-models": "^0.7.7",
-		"automattic/jetpack-plans": "^0.17.0"
+		"automattic/jetpack-connection": "^9.24.1-alpha",
+		"automattic/jetpack-plans": "^0.17.1-alpha",
+		"automattic/jetpack-plugins-installer": "^0.6.3-alpha",
+		"automattic/jetpack-protect-models": "^0.7.8-alpha",
+		"automattic/jetpack-sync": "^5.9.4-alpha"
 	},
 	"require-dev": {
-		"yoast/phpunit-polyfills": "^4.0.0",
-		"automattic/phpunit-select-config": "^1.0.12"
+		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"yoast/phpunit-polyfills": "^4.0.0"
 	},
+	"suggest": {
+		"automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
+	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
 	"autoload": {
 		"classmap": [
 			"src/"
 		]
 	},
-	"scripts": {
-		"build-development": "echo 'Add your build step to composer.json, please!'",
-		"build-production": "echo 'Add your build step to composer.json, please!'",
-		"phpunit": [
-			"phpunit-select-config phpunit.#.xml.dist --colors=always"
-		],
-		"test-php": "@composer phpunit",
-		"test-php-coverage": "php -dpcov.directory=. ./vendor/bin/phpunit-select-config phpunit.#.xml.dist --coverage-php \"$COVERAGE_DIR/php.cov\""
-	},
-	"minimum-stability": "dev",
-	"prefer-stable": true,
 	"extra": {
 		"branch-alias": {
 			"dev-trunk": "0.11.x-dev"
@@ -44,7 +38,13 @@
 			"::PACKAGE_VERSION": "src/class-status.php"
 		}
 	},
-	"suggest": {
-		"automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
+	"scripts": {
+		"build-development": "echo 'Add your build step to composer.json, please!'",
+		"build-production": "echo 'Add your build step to composer.json, please!'",
+		"phpunit": [
+			"phpunit-select-config phpunit.#.xml.dist --colors=always"
+		],
+		"test-php": "@composer phpunit",
+		"test-php-coverage": "php -dpcov.directory=. ./vendor/bin/phpunit-select-config phpunit.#.xml.dist --coverage-php \"$COVERAGE_DIR/php.cov\""
 	}
 }
