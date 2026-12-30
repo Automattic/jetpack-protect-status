@@ -5,7 +5,7 @@
 	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-connection": "^9.25.0",
+		"automattic/jetpack-connection": "^9.25.1-alpha",
 		"automattic/jetpack-plans": "^0.17.2",
 		"automattic/jetpack-plugins-installer": "^0.6.3",
 		"automattic/jetpack-protect-models": "^0.7.8",
